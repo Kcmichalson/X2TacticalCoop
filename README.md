@@ -4,7 +4,7 @@ Networked 2-player tactical co-op for *XCOM 2: War of the Chosen*.
 
 Fireteam lets two players play missions together over the network without the need of screen sharing or Parsec. Players share one XCOM squad against the AI on the current Steam build (no beta branch needed).
 
-> Work in progress (`v0.8.5`). Core tactical co-op over Steam and LAN is playable through campaign missions.
+> Version 1.0.0. Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3847962847
 
 Host runs the strategy layer and launches missions from their campaign. The partner joins tactical missions directly, and all results (XP, wounds, deaths, loot) stay in the host's campaign.
 
@@ -33,8 +33,16 @@ Host runs the strategy layer and launches missions from their campaign. The part
 ## Known Limitations
 
 * Hardcoded engine networking limits prevent more than two players.
-* Some narrative events currently only play on the host's machine.
+* Currently incompatible with LWOTC and other total overhauls.
 * Do not add or remove this mod mid-mission. Adding or removing it between missions on the strategy layer is safe.
+* On big enemy turns and long missions, the client's screen falls behind; it then skips ahead to catch up, so some animations are skipped.
+* VIPs, civilians, and hacked or mind-controlled enemies currently always belong to the host.
+* A hack may not appear correctly on the client's screen, but the host's result is always correct.
+* Quicksave and quickload are disabled while connected.
+
+## Bug Reports
+
+If you run into any issues or have feedback, tick **Verbose log** in the CO-OP: EXPERIMENTAL FIXES menu before playing, then share your Launch.log (in `Documents\My Games\XCOM2 War of the Chosen\XComGame\Logs`) in the Bug reports & feedback discussion on the Workshop page.
 
 ## Building
 
@@ -42,6 +50,11 @@ This repository contains only the mod's UnrealScript source.
 
 * Built with the XCOM 2: War of the Chosen SDK (Unreal Engine 3 / UnrealScript).
 * Standard ModBuddy / [X2ModBuildCommon](https://github.com/X2CommunityCore/X2ModBuildCommon) project structure (`X2TacticalCoop.x2proj`).
+
+## Credits
+
+* Thanks to the Community Highlander team; this mod depends on their work.
+* Thanks to Mr.Fear for their encouragement and brief explanation of XCOM 2 networking.
 
 ## Disclaimer
 
