@@ -75,7 +75,7 @@ simulated function InitScreen(XComPlayerController InitController, UIMovie InitM
 	PanelBG = Spawn(class'UIBGBox', Container).InitBG('X2TC_FixesBG', 0, 0, PANEL_WIDTH, PANEL_HEIGHT);
 
 	Header = Spawn(class'UIX2PanelHeader', Container);
-	Header.InitPanelHeader('X2TC_FixesHeader', "CO-OP: FIXES" @ class'X2TC_CoopListener'.static.VersionTag(), "This PC only. All on at launch. Turn one off only if it misbehaves, and tell the host.");
+	Header.InitPanelHeader('X2TC_FixesHeader', "CO-OP: EXPERIMENTAL FIXES" @ class'X2TC_CoopListener'.static.VersionTag(), "For troubleshooting. This PC only. All on at launch. Turn one off only if it misbehaves, and tell the host.");
 	Header.SetHeaderWidth(PANEL_WIDTH - 20);
 	Header.SetPosition(10, 10);
 
@@ -135,12 +135,15 @@ function BuildOrder()
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_WHEEL);
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_STEP_ALL);
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_CATCH_UP);
+	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_SKIP_AHEAD);
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_PARTNER_PAUSE);
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_CAMERA);
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_WATCHER_CAMERA);
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_PARTNER_LOOKAT);
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_HACK_ROUTING);
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_HACK_NO_CLICK);
+	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_HACK_METER);
+	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_MC_GROUP);
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_SP_RULES);
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_FLANK_CRIT);
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_SUPPRESSION);
