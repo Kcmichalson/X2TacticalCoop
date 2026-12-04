@@ -4,7 +4,7 @@ Networked 2-player tactical co-op for *XCOM 2: War of the Chosen*.
 
 Fireteam lets two players play missions together over the network without the need of screen sharing or Parsec. Players share one XCOM squad against the AI on the current Steam build (no beta branch needed).
 
-> Version 1.0.0. Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3847962847
+> Version 1.0.4. Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3847962847
 
 Host runs the strategy layer and launches missions from their campaign. The partner joins tactical missions directly, and all results (XP, wounds, deaths, loot) stay in the host's campaign.
 
