@@ -1,8 +1,8 @@
 //---------------------------------------------------------------------------------------
 //  X2TacticalCoop: X2TC_CoopFixesScreen
 //
-//  What it changes: adds the CO-OP: FIXES screen. Either player opens it with CO-OP: FIXES
-//  on the tactical HUD (X2TC_CoopListener). It lists SAFE MODE and one checkbox per fix
+//  What it changes: adds the CO-OP: EXPERIMENTAL FIXES screen. Either player opens it with
+//  CO-OP: EXPERIMENTAL FIXES in the Co-op panel on the tactical HUD (X2TC_CoopListener). It lists SAFE MODE and one checkbox per fix
 //  (the list scrolls); each click changes X2TC_CoopFixes on this machine only and is
 //  logged. Esc, the B button, right-click or CLOSE close it. A new screen, not a class
 //  override; built like X2TC_CoopSquadScreen.
@@ -124,6 +124,7 @@ function BuildOrder()
 	Order.Length = 0;
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_CRASH_CLEANUP);
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_REPLAY_VISUALS);
+	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_DROP_LINK);
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_BOUND_SKIP);
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_CAN_ACT);
 	Order.AddItem(class'X2TC_CoopFixes'.const.FIX_TARGET_REFRESH);
